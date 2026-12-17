@@ -1,0 +1,6 @@
+# Ignora tudo dentro de artigos_pdf, mas mantém a pasta com .gitkeep
+artigos_pdf/
+
+# Outros arquivos verdes da raiz
+baixar_artigos_pdf.py
+levantamento_bibliografico_xApps.md
